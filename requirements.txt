@@ -1,1 +1,9 @@
-fastapi uvicorn sqlalchemy pdf2image pytesseract pillow jinja2 psycopg2-binary python-multipart
+fastapi
+uvicorn
+sqlalchemy
+pdf2image
+pytesseract
+pillow
+jinja2
+psycopg2-binary
+python-multipart
